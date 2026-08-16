@@ -1,6 +1,6 @@
 # @la_minute_code/sdk
 
-Le contrat public pour écrire un plugin [Minute Bot](https://github.com/La-minute-de-code/minute_bot) :
+Le SDK pour écrire un plugin [Minute Bot](https://github.com/La-minute-de-code/minute_bot) :
 la classe `Plugin`, le `PluginContext` transmis à ses hooks, et le schéma du manifeste `plugin.json`.
 
 > **Statut : pré-1.0** (`0.3.0` actuellement). Le contrat a déjà cassé deux fois avant d'atteindre
